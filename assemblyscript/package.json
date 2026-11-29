@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "assemblyscript": "0.28.20",
+    "assemblyscript": "0.28.21",
     "typescript": "5.9.3"
   }
 }
